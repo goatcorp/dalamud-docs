@@ -15,6 +15,9 @@ Use AI if it helps, but you must understand, test, and be able to explain your
 code. Disclose your level of AI use. Entirely AI-generated submissions will be
 auto-rejected; undisclosed AI use or repeated violations will result in a ban.
 
+Your `manifest.toml` must include the `ai_disclosure` block mentioned below if
+your usage of generative AI falls under the disclosure requirements.
+
 ## Purpose
 
 This policy establishes guidelines for the acceptable use of AI tools in the
@@ -36,8 +39,20 @@ standard as code written by hand. How you produce your code is up to you; what
 matters is that you can stand behind it.
 
 **Disclosure:** If AI was used at any point beyond basic autocomplete, disclose
-the level of AI involvement in your pull request description. We use the
-following levels, adapted from [AI-DECLARATION.md](https://ai-declaration.md/):
+the level of AI involvement in your `manifest.toml`, and, if you wish, the pull
+request description of your plugin or update submission.
+
+```toml
+[plugin.ai_disclosure]
+# Whether your plugin contains any audiovisual assets made using generative AI (including the icon)
+assets = false
+# Whether your plugin contains code made using generative AI, and which level this happened
+code = "assist"
+# Some context shown to users (freeform)
+context = "I used AI for help with some graphics rendering functions."
+```
+
+We use the following levels, adapted from [AI-DECLARATION.md](https://ai-declaration.md/):
 
 - **None:** No AI tools were used at any point. _You do not need to disclose
   this level._
