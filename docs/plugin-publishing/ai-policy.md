@@ -52,7 +52,8 @@ code = "assist"
 context = "I used AI for help with some graphics rendering functions."
 ```
 
-We use the following levels, adapted from [AI-DECLARATION.md](https://ai-declaration.md/):
+We use the following levels, adapted from
+[AI-DECLARATION.md](https://ai-declaration.md/):
 
 - **None:** No AI tools were used at any point. _You do not need to disclose
   this level._
